@@ -1,0 +1,9 @@
+Если зановов формировать БД необходимо в файле utils/recommender.py закоментировать:
+# Вызывается после сохранения новой идеи (см. post_save в модели)
+build_faiss_index()
+
+Формирование БД данными запустить сначала:
+1) python manage.py initadmins
+2) python manage.py create_fake_users 300
+3) python manage.py generate_boards
+4) python manage.py import_pins_from_dataset
